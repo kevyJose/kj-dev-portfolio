@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# kevinjose.io
 
-## Getting Started
+My portfolio and live CV: experience, skills and case studies of what I've built, in one place.
 
-First, run the development server:
+**Live site:** [kevinjose.io](https://kevinjose.io)
+
+## Stack
+
+- **Next.js 16** (App Router, static generation) and **React 19**
+- **TypeScript** in strict mode
+- **Tailwind CSS v4**, with light and dark themes via `next-themes`
+- A **hand-written WebGL shader** for the animated aurora in the hero (no animation library)
+- Deployed on **Vercel**
+
+## The aurora background
+
+`components/background/` holds a small custom WebGL renderer. A fragment shader draws three drifting ribbons of light over a faint CSS grid. It:
+
+- loads on the client only, over a static CSS glow, so the first paint is instant and there's a fallback without WebGL
+- pauses when the hero is off screen (`IntersectionObserver`) or the tab is hidden
+- renders a single still frame for visitors who prefer reduced motion
+- caps the pixel ratio on small screens to save battery
+
+## Content
+
+All copy lives in typed files under `content/`, so updating the CV means editing data, not components:
+
+| File                    | What it holds                                       |
+| ----------------------- | --------------------------------------------------- |
+| `content/profile.ts`    | Name, headline, about text, links                   |
+| `content/experience.ts` | Roles and highlights                                |
+| `content/projects.ts`   | Project cards and case studies (`/projects/[slug]`) |
+| `content/skills.ts`     | Skill groups and strengths                          |
+| `content/education.ts`  | Education                                           |
+
+## Running locally
+
+Requires Node 20.9 or later.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Script                            | What it does                            |
+| --------------------------------- | --------------------------------------- |
+| `npm run build`                   | Production build (every page is static) |
+| `npm run lint`                    | ESLint                                  |
+| `npm run typecheck`               | Generates route types, then runs `tsc`  |
+| `npm run format` / `format:check` | Prettier                                |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+© Kevin Jose. All rights reserved. The code is public so you can see how it's built; please don't reuse the design or content.
