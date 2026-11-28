@@ -62,7 +62,7 @@ export const experience: Role[] = [
     ],
   },
   {
-    company: "Bank of New Zealand",
+    company: "The Bank of New Zealand",
     title: "Software Developer (Intern)",
     start: "Nov 2021",
     end: "Feb 2022",
