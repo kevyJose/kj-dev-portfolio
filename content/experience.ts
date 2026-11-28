@@ -17,7 +17,7 @@ export const experience: Role[] = [
       },
       {
         label: "AI-boosted engineering",
-        text: "Using Claude Code and Codex daily, applying agentic development to speed up implementation, exploration and iteration.",
+        text: "Using Claude Code (since February 2026) and Codex (since June 2026), applying agentic development to speed up implementation, exploration and iteration.",
       },
     ],
   },

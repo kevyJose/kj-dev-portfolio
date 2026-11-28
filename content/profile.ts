@@ -12,7 +12,7 @@ export const profile: Profile = {
     "My background spans full-stack engineering, GIS, insurance, banking and e-commerce, with a BE (Hons) in Software Engineering from Victoria University of Wellington. Outside my day job I build software for clients through my own business, Forza Tech.",
   ],
   agenticFocus:
-    "I'm building toward an agent-first engineering workflow: using coding agents such as Claude Code and Codex alongside conventional engineering practice to explore codebases, prototype ideas, implement changes and iterate quickly. The goal isn't just generating code. It's increasing the scope of problems one engineer can own end to end, while keeping engineering judgement, quality and product focus.",
+    "I've built with Claude Code since February 2026, across my day job and client projects, and with Codex since June 2026. I'm working toward an agent-first engineering workflow: using coding agents alongside conventional engineering practice to explore codebases, prototype ideas, implement changes and iterate quickly. The goal isn't just generating code. It's increasing the scope of problems one engineer can own end to end, while keeping engineering judgement, quality and product focus.",
   now: [
     { key: "building", value: "E-commerce @ Trilogy Care" },
     { key: "shipping", value: "Shamar B2B ordering" },
